@@ -31,9 +31,6 @@ export class CreateTodosLambdaStack extends Stack {
       environment: {
         TABLE_NAME: props.tableDetails.tableName,
       },
-      bundling: {
-        nodeModules: ["@smithy/service-error-classification"],
-      },
     });
     this.lambdaIntegration = new LambdaIntegration(lambda);
     props.tableDetails.grantWriteData(lambda);

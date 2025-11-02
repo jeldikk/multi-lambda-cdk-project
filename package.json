@@ -25,14 +25,13 @@
     "typescript": "~5.6.3"
   },
   "dependencies": {
+    "@aws-lambda-powertools/tracer": "^2.28.1",
     "@middy/core": "^6.4.5",
     "@middy/http-header-normalizer": "^6.4.5",
     "@middy/http-json-body-parser": "^6.4.5",
     "@middy/input-output-logger": "^6.4.5",
-    "@smithy/service-error-classification": "^4.2.4",
     "aws-cdk-lib": "2.215.0",
     "aws-sdk": "^2.1692.0",
-    "aws-xray-sdk": "^3.11.0",
     "constructs": "^10.0.0",
     "dotenv": "^17.2.3",
     "dynamoose": "^4.0.4",
