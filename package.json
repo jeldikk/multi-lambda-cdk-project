@@ -13,6 +13,7 @@
     "synth": "cdk synth"
   },
   "devDependencies": {
+    "@aws-sdk/types": "^3.930.0",
     "@types/aws-lambda": "^8.10.157",
     "@types/jest": "^29.5.14",
     "@types/node": "22.7.9",
@@ -25,11 +26,15 @@
     "typescript": "~5.6.3"
   },
   "dependencies": {
+    "@aws-amplify/auth": "^6.16.0",
     "@aws-lambda-powertools/tracer": "^2.28.1",
+    "@aws-sdk/client-cognito-identity": "^3.932.0",
+    "@aws-sdk/credential-providers": "^3.932.0",
     "@middy/core": "^6.4.5",
     "@middy/http-header-normalizer": "^6.4.5",
     "@middy/http-json-body-parser": "^6.4.5",
     "@middy/input-output-logger": "^6.4.5",
+    "aws-amplify": "^6.15.7",
     "aws-cdk-lib": "2.215.0",
     "aws-sdk": "^2.1692.0",
     "constructs": "^10.0.0",

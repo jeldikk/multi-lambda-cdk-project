@@ -11,3 +11,8 @@ cdk.out
 .env
 .env.*.local
 .env.local
+
+# generated files
+*.log
+*.zip
+outputs.json
