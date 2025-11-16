@@ -8,6 +8,7 @@ import { GetTodosLambdaStack } from "../lib/get-todos-lambda.stack";
 import { GetIndiTodoLambdaStack } from "../lib/get-indi-todo-lambda.stack";
 import { PatchTodoLambdaStack } from "../lib/patch-todo-lambda.stack";
 import { DeleteTodoLambdaStack } from "../lib/delete-todo-lambda.stack";
+import { AuthStack } from "../lib/auth.stack";
 
 const app = new cdk.App();
 // new MultiLambdaApiStack(app, 'MultiLambdaApiStack', {
@@ -26,6 +27,7 @@ const app = new cdk.App();
 //   /* For more information, see https://docs.aws.amazon.com/cdk/latest/guide/environments.html */
 // });
 const databaseStack = new DatabaseStack(app, "TodoDatabaseStack");
+const authStack = new AuthStack(app, "AuthStack");
 const createTodoLambda = new CreateTodosLambdaStack(
   app,
   "CreateTodosLambdaStack",
@@ -59,4 +61,5 @@ new ApiStack(app, "TodoAPIStack", {
   getIndiTodoLambda: getIndiTodoLambda.lambdaIntegration,
   patchTodoLambda: patchTodoLambda.lambdaIntegration,
   deleteTodoLambda: deleteTodoLambda.lambdaIntegration,
+  userPool: authStack.readonlyUserPool,
 });
